@@ -1,6 +1,10 @@
 # Disney+ Clone
 
 <p align="center">
+  <img src="src/assets/Images/logo.png" alt="Disney+ logo" width="180" />
+</p>
+
+<p align="center">
 <img src="public/Hero.png" alt="Disney+ Clone interface screenshot" />
 </p>
 
