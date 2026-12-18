@@ -1,4 +1,4 @@
-# 🎬 Disney+ ✨
+# 🎬 Disney+
 
 <p align="center">
   <img src="src/assets/Images/logo.png" alt="Disney+ logo" width="180" />
